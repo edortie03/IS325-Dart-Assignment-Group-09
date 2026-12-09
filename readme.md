@@ -16,6 +16,5 @@
 | 05 | PETER, KELVIN MBIZO | 32403/T.2024ISM |
 | 06 | MAKINU, HAPPNES NYORI | 33533/T.2024ISM |
 | 07 | WILLIAM, ENOCK PAULO | 34690/T.2024ISM |
-| 08 | [8th Member Full Name] | [8th Member Registration Number] |
 
 
