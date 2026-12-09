@@ -43,7 +43,7 @@ IS325-Dart-Assignment-Group-09/
 ### Execution Steps
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com<your-username>/IS325-Dart-Assignment-Group-09.git
+   git clone https://github.com/edortie03/IS325-Dart-Assignment-Group-09.git
    cd IS325-Dart-Assignment-Group-09
    ```
 
